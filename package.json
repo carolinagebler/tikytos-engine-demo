@@ -1,0 +1,14 @@
+{
+  "name": "tikytos-engine-demo",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Synthetic, dependency-free state-machine demo associated with the Tikytos Adventure project",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  }
+}
